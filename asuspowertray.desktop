@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=ASUS Power Tray
+GenericName=ASUS Power Tray
+Comment=System tray utility for ASUS laptops
+Exec=asuspowertray
+Icon=asuspowertray
+Terminal=false
+Categories=Utility;
+Keywords=asus;rog;power;profile;tray;
+StartupNotify=false

@@ -1,0 +1,16 @@
+[package]
+name = "asuspowertray"
+version = "0.1.0"
+rust-version = "1.85"
+edition = "2024"
+
+[dependencies]
+ksni = "0.3.7"
+tokio = { version = "1", features = ["macros", "rt", "time", "signal"] }
+
+[profile.release]
+lto = "fat"
+strip = true
+codegen-units = 1
+opt-level = "s"
+panic = "abort"
